@@ -195,7 +195,7 @@ def fetch_char_official() -> dict[str, dict[str, str]]:
                     img_url is None
                     and "name" in entry_item
                     and (
-                        entry_item["name"].startswith("UI_AvatarIcon_")
+                        "UI_AvatarIcon_" in entry_item["name"]
                         or entry_item["name"].endswith(f"{name}.png")
                         or entry_item["name"].endswith("头像.png")
                         or entry_item["name"].endswith("Icon.png")
