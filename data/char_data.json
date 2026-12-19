@@ -64,11 +64,19 @@
             },
             {
                 "target_zh": "诺艾尔",
-                "title_zh": "琴关于诺艾尔",
+                "title_zh": "琴关于诺艾尔·想法",
                 "content_zh": "诺艾尔，嗯…那个努力想要成为西风骑士的少女。她的内心仍有软弱之处，现在这个阶段，也许还不适合让她接触外界的凶险。",
                 "target_en": "Noelle",
-                "title_en": "Jean about Noelle",
+                "title_en": "Jean about Noelle: Thoughts",
                 "content_en": "Noelle... She puts enormous effort into trying to become a Knight of Favonius. However, I fear she is not quite ready for the dangers that lie beyond Mondstadt's walls."
+            },
+            {
+                "target_zh": "诺艾尔",
+                "title_zh": "琴关于诺艾尔·改变",
+                "content_zh": "成为正式骑士之后，诺艾尔的生活并没有发生太大的变化，一样会回应每一声求助，一样会活跃在每一个需要她的地方。但看到她没有因为骑士的名号强求自己承担更多压力…我很为她高兴。早在获得这个名号之前，她就已经拥有骑士的实质了。",
+                "target_en": "Noelle",
+                "title_en": "Jean about Noelle: Change",
+                "content_en": "Noelle's life hasn't changed much since she became an official Knight. She still answers every cry for help, going wherever she's needed. But I'm glad to see she hasn't forced herself to take on more. Even before she acceded to her present title, she was already a worthy Knight."
             },
             {
                 "target_zh": "罗莎莉亚",
@@ -860,6 +868,14 @@
                 "target_en": "Durin",
                 "title_en": "Venti about Durin",
                 "content_en": "Another one of Madame Mage's children here in Mondstadt, what fun! My new little friend looked like he wanted to play with a certain older, bigger friend of mine — so I arranged a little introduction, and voila! It turns out my big friend was the more excited of the two! Why, you should've seen him jumping for joy, patting his belly, and dancing in circles. Oh dear, did he hear what I just said? Quick, quick, let's take cover behind that tree!"
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "温迪关于瓦沙嘉",
+                "content_zh": "听说安娜丝塔夏刚刚就任至冬女皇的时候，被很多人评价为「暴君」…哈哈，可真是的，他们一定没见过当年的「高塔孤王」迭卡拉庇安。\n在我看来，安娜丝塔夏分明从一开始就是一位温柔慈爱的神呀。",
+                "target_en": "Anastasya",
+                "title_en": "Venti about Vassaga",
+                "content_en": "They say that many called Anastasya a \"tyrant\" when she first took the throne... Hah. Spoken like people who never saw Decarabian in his heyday.\nThe way I see it, she was always a gentle, loving god."
             }
         ]
     },
@@ -2116,6 +2132,14 @@
                 "content_en": "Tell me, how has Mr. Zhongli been lately? Not bad, you say? Seems he's had no problem acclimating to \"mortal\" life. Hmph, he sure had me fooled. Such a fiasco mustn't be so easily forgiven! The only way to reconciliation is fierce combat! What do you mean I'm no match for him? Hahaha..."
             },
             {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "达达利亚关于「女皇」",
+                "content_zh": "女皇大人其实很温柔。但正是因为太温柔了，所以才不得不变得冷酷。正是因为梦想和平，才要向整个世界宣战。也正是因为她与世界为敌，我才有机会与你相识。",
+                "target_en": "Anastasya",
+                "title_en": "Tartaglia about the Tsaritsa",
+                "content_en": "Her Royal Highness the Tsaritsa is actually a gentle soul. Too gentle, in fact, and that's why she had to harden herself. Likewise, she declared war against the whole world only because she dreams of peace. And because she made an enemy of the world, I had the chance to become acquainted with you."
+            },
+            {
                 "target_zh": "法尔伽",
                 "title_zh": "达达利亚关于法尔伽",
                 "content_zh": "法尔伽吗？哼，光是想到，有朝一日能和西风骑士团的顶点、传说中的「北风骑士」交手，就兴奋得颤抖。活在这个世界上，真是美妙。",
@@ -2364,6 +2388,14 @@
                 "target_en": "Zibai",
                 "title_en": "Zhongli about the White Horse Adeptus",
                 "content_en": "The white horse... An old acquaintance, and one I haven't met in a very long time... One laments spring nights, how short they last, and autumn days that quickly pass. A steed that bolts and swiftly flees, a candle shivering in the breeze."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "钟离关于瓦沙嘉",
+                "content_zh": "「契约」的根基是互信。当坚冰与层岩都认可了彼此的牢靠不移，契约的细枝末节便已无需过分斟酌。",
+                "target_en": "Anastasya",
+                "title_en": "Zhongli about Vassaga",
+                "content_en": "The foundation of a \"contract\" is mutual trust. Once resolute ice and redoubtable stone each recognized the other's unyielding strength, the finer details of the contract required no excessive deliberation."
             }
         ]
     },
@@ -3641,6 +3673,14 @@
                 "target_en": "Yumemizuki Mizuki",
                 "title_en": "Raiden Shogun about Yumemizuki Mizuki",
                 "content_en": "Yumemizuki Mizuki is one of Miko's old acquaintances, but I struggle to understand their friendship. Though they share an irreplaceable bond, they seem reluctant to associate with each other in public, instead engaging in a long-standing business feud. In the end, much of their rivalry centers around projects that end up improving people's lives, so I see no reason to intervene."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "雷电将军关于瓦沙嘉",
+                "content_zh": "我甚至一度以为天理是正确的…维持现状，抵达永恒，便不会再失去什么。知晓了「原神」计划之后，我再度确认了这般执念的荒谬之处。\n安娜丝塔夏女皇从冻结了千年的时空之中苏醒，必然知晓永恒的深意…可她却依旧未受执念所困。她应当拥有纠正世界的资格。",
+                "target_en": "Anastasya",
+                "title_en": "Raiden Shogun about Vassaga",
+                "content_en": "I once believed the Heavenly Principles were correct... That if we preserved the status quo and reached eternity, we would never again know loss. Learning about the allogene plan confirmed, once again, just how absurd this obsession is.\nTsaritsa Anastasya, having awakened from a place in time that had been frozen for a thousand years, surely knew eternity on a profound level. Yet, she was unbound by an obsession with it... I believe she is qualified to set this world to rights."
             }
         ]
     },
@@ -4729,11 +4769,19 @@
         "lines": [
             {
                 "target_zh": "柯莱",
-                "title_zh": "提纳里关于柯莱",
+                "title_zh": "提纳里关于柯莱·道路",
                 "content_zh": "这孩子刚被带过来的时候，可以说是大字不识一个。不过问题不大。她学习勤奋，态度也认真，进步很快。只是，距离她习得精湛医术的目标还有很远的路要走。她有时会给自己很大的压力…噢，你有机会的话也多帮帮她吧？就当是我这个做师父的拜托你啦，多谢。",
                 "target_en": "Collei",
-                "title_en": "Tighnari about Collei",
+                "title_en": "Tighnari about Collei: The Road Ahead",
                 "content_en": "When that child was first brought here, she was effectively illiterate. It wasn't a huge issue, though. She's a hard worker and a diligent student, so she's made good progress. Still, her goal is to learn advanced medical techniques, so she still has a long way to go. She sometimes puts too much pressure on herself... Help her out when you can, would you? Consider it a favor for me as her mentor. Thanks a lot."
+            },
+            {
+                "target_zh": "柯莱",
+                "title_zh": "提纳里关于柯莱·成长",
+                "content_zh": "当上正式巡林员以后，柯莱更有干劲，待人接物也更成熟自信了。成长很难，但我必须得说，柯莱做得很好。",
+                "target_en": "Collei",
+                "title_en": "Tighnari about Collei: Growth",
+                "content_en": "Ever since she became an official Forest Ranger, Collei has been more driven, and she's grown in maturity and confidence when dealing with others. Growing up is hard, but I say she's done a brilliant job."
             },
             {
                 "target_zh": "赛诺",
@@ -5036,11 +5084,19 @@
             },
             {
                 "target_zh": "柯莱",
-                "title_zh": "赛诺关于柯莱",
+                "title_zh": "赛诺关于柯莱·封印",
                 "content_zh": "我曾经帮她封印了体内的魔神残骸，但封印的过程给她带来了很大的痛苦。那种程度的痛苦可能比死亡更让人害怕，她能够坚持下来，很了不起。",
                 "target_en": "Collei",
-                "title_en": "Cyno about Collei",
+                "title_en": "Cyno about Collei: The Seal",
                 "content_en": "I once helped Collei seal away the god's remains in her body, but the process was an unthinkably painful one. To many, enduring that kind of pain would be a prospect more terrifying than death, so it was very admirable that she was able to persevere through it all."
+            },
+            {
+                "target_zh": "柯莱",
+                "title_zh": "赛诺关于柯莱·辈分",
+                "content_zh": "看着朋友一步步走向梦想中的自己，我也很高兴。当然，这么说不太全面，柯莱不光是朋友，还是家里的大姐。嗯，辈分的事我们几个都谈妥了。",
+                "target_en": "Collei",
+                "title_en": "Cyno about Collei: Seniority",
+                "content_en": "It makes me happy to see a friend gradually become the person she's always dreamed of. Of course, Collei isn't just any old friend, though — she's also the big sister of our family. That's right, we discussed the matter of seniority, and that's where we landed."
             },
             {
                 "target_zh": "艾尔海森",
@@ -5255,11 +5311,19 @@
             },
             {
                 "target_zh": "柯莱",
-                "title_zh": "纳西妲关于柯莱",
+                "title_zh": "纳西妲关于柯莱·宝石",
                 "content_zh": "我听说过她的故事，她的坚韧如宝石般璀璨夺目。她经历了太多，希望须弥的葱绿能够长久地庇护她，令她像普通的女孩子那样健康成长。",
                 "target_en": "Collei",
-                "title_en": "Nahida about Collei",
+                "title_en": "Nahida about Collei: A Gem",
                 "content_en": "When I heard her story for the first time, her tenacity shone through like a dazzling gemstone. She's been through so much... I hope that just as the rainforest supports all kinds of life, Sumeru will always provide a safe and nurturing environment for her, so that she can grow up healthy and strong."
+            },
+            {
+                "target_zh": "柯莱",
+                "title_zh": "纳西妲关于柯莱·花园",
+                "content_zh": "除掉杂草，花园就又是漂亮无比的模样了。多好啊，她有独属于她的美丽日子。",
+                "target_en": "Collei",
+                "title_en": "Nahida about Collei: Garden",
+                "content_en": "With the weeds removed, the garden may be restored to a beauty beyond compare. It's so wonderful to see her reclaim those beautiful days for herself."
             },
             {
                 "target_zh": "艾尔海森",
@@ -5324,6 +5388,14 @@
                 "target_en": "Mavuika",
                 "title_en": "Nahida about Haborym",
                 "content_en": "The Abyss manifests its power in a manner that is most devastating to the place in question. In Sumeru, it was forbidden knowledge. In Natlan, it was monstrous creatures. Our experience combatting the Abyss is inapplicable to Natlan for that very reason, but I still regret that I was unable to offer aid. Thankfully, the crisis has now been resolved, and Mavuika said many Natlanese are planning to visit Sumeru. I plan to welcome them with open arms!"
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "纳西妲关于瓦沙嘉",
+                "content_zh": "至冬本应是一片更加荒芜的冰原。在那方世界之中，一切关于生命的明媚，皆可归功于「慈爱」的滋养。",
+                "target_en": "Anastasya",
+                "title_en": "Nahida about Vassaga",
+                "content_en": "It is a testament to the nurturing power of love that Snezhnaya did not become even more of a desolate wasteland, but rather remained a home to life in all its beauty."
             }
         ]
     },
@@ -5422,6 +5494,14 @@
                 "target_en": "Raiden Shogun",
                 "title_en": "Wanderer about the Raiden Shogun",
                 "content_en": "She completely neglected her own creation, and to add insult to injury, she said it was because she \"couldn't bring herself to intervene\" in my fate..."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "流浪者关于「女皇」",
+                "content_zh": "人人都称赞她的温柔与慈爱，却不知「爱」也是「罪」的一种。搞不好是代偿心理作祟哦？",
+                "target_en": "Anastasya",
+                "title_en": "Wanderer about the Tsaritsa",
+                "content_en": "Everyone praises her for her kindness and benevolence, but they forget that love is also a form of sin. What if she's just trying to compensate for something?"
             },
             {
                 "target_zh": "哥伦比娅",
@@ -6837,6 +6917,14 @@
                 "target_en": "Escoffier",
                 "title_en": "Furina about Escoffier",
                 "content_en": "Oh? You've met my Patissiere Supreme? Thanks to Escoffier, I used to have my pick of delectable confections, even beyond Gateau Debord. Unfortunately, after everything that happened, I can no longer afford what the Palais Mermonia was paying her. Hm? Oh, don't worry, we're still in touch. I like to send her homemade dishes of my own. I even invented a new one not too long ago — \"Harra Fruit Fish Jelly Macaroni\"... Sounds good, right? I'll make it for you sometime."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "芙宁娜关于瓦沙嘉",
+                "content_zh": "我其实一直对「芭蕾」这种坚强中透着柔美的艺术形式非常好奇…直到我看见，至冬有着这样的一位「女主人」，一下子就全明白啦。",
+                "target_en": "Anastasya",
+                "title_en": "Furina about Vassaga",
+                "content_en": "I've always been fascinated by art forms like ballet, which manage to convey a gentle beauty despite the stoic resilience that characterize them on the surface... But I have to say, witnessing Snezhnaya's leader helped me to understand this aesthetic on a whole new level."
             }
         ]
     },
@@ -7363,6 +7451,14 @@
                 "target_en": "Furina",
                 "title_en": "Arlecchino about Furina",
                 "content_en": "I asked Lyney to deliver an assortment of cakes for her theater troupe to enjoy during teatime. The children made the cakes themselves as a gesture to express the support and enthusiasm of her \"audience.\" I do hope she enjoys them."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "阿蕾奇诺关于「女皇」",
+                "content_zh": "在我入狱时，是女皇大人赦免了我的罪过，赐予我执行官的身份。相较于伪善之人冠冕堂皇的话术，我能从她身上感受到真正的「慈爱」。然而…这份慈爱能否融化辽阔的冰雪，没有人清楚答案。我只知道，如果有一天我们被迫决裂，我会毫不犹豫地向她挥剑，这是我能给出的最高敬意。",
+                "target_en": "Anastasya",
+                "title_en": "Arlecchino about the Tsaritsa",
+                "content_en": "When I was imprisoned, it was the Tsaritsa who pardoned me and gave me the title of Harbinger. I could sense she was a person of true sincerity and compassion, unlike all those pompous hypocrites with their posturing and rhetoric. Yet... It's difficult to say whether her compassion alone is enough to melt the ice and snow that permeates her land. All I can say is this... If we are forced to be at odds one day, I will raise my weapon against her without hesitation, because that is the greatest level of respect I am able to bestow."
             },
             {
                 "target_zh": "哥伦比娅",
@@ -8399,6 +8495,14 @@
                 "target_en": "Yumemizuki Mizuki",
                 "title_en": "Mavuika about Yumemizuki Mizuki",
                 "content_en": "Ah, she left a very positive impression. When she first arrived in Natlan, I heard that she had a great deal of interest in our hot springs and spent quite some time studying their properties. But, it wasn't for profit. She was interested in their role in improving mental health. Such a pure cause deserved our support and respect.\nSpeaking of which... Is it true that the current Archon of Inazuma enjoys hot springs as well? If that's the case, I believe I've found a good starting point for our next conversation."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "玛薇卡关于瓦沙嘉",
+                "content_zh": "身为人类，我获得了「魔神级」的力量，安娜丝塔夏身为魔神，获得了「降临者级」的力量。\n只要威胁尚存，世上的人们就不会停止找寻「超越」的途径。\n等到某一天，身为降临者的你也找到了什么「超越」的方法，记得来让我开开眼界。",
+                "target_en": "Anastasya",
+                "title_en": "Mavuika about Vassaga",
+                "content_en": "I'm a human who attained the power of a \"god,\" and Anastasya is a god who gained the power of a Descender.\nAs long as threats to our existence remain, the people of this world will never stop seeking ways to transcend.\nAs a Descender, if you ever find a way to transcend further still... come and show me, alright? That'll be an eye-opener, for sure."
             }
         ]
     },
@@ -9218,6 +9322,14 @@
                 "target_en": "Jahoda",
                 "title_en": "Flins about Jahoda",
                 "content_en": "Jahoda always seems to show up where you would least expect. One day, you'll find her by a scrap pile at the Krumkake Craftshop, another, you'll see her out on the balcony of some wealthy family's house in Nasha Town. She is rapidly learning the philosophy of survival... her teacher being the land of Nod-Krai itself."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "菲林斯关于「女皇」",
+                "content_zh": "挪德卡莱是至冬领土的一部分，不过我们没有说「女皇在上」这种话的习惯。「我们」指的是谁？自然是「执灯人」…不然呢？",
+                "target_en": "Anastasya",
+                "title_en": "Flins about the Tsaritsa",
+                "content_en": "Although Nod-Krai is technically a part of Snezhnaya, you won't hear us habitually refer to \"Her Majesty, the Tsaritsa.\" ...Who's \"us\"? Hehe... The Lightkeepers, of course... Who else?"
             }
         ]
     },
@@ -9617,6 +9729,14 @@
                 "content_en": "The Hydro Dragon who serves as the Iudex of Fontaine? Hmm... Another Dragon who puts people in prison. I'm not sure I'd want to meet him."
             },
             {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "哥伦比娅关于「冰之女皇」",
+                "content_zh": "我第一次在至冬宫的花园里唱歌的时候，「女皇」恰好途经那里，她静静地站在一旁，像一尊还没来得及刻画表情的雕像。有一刻，我感觉她想对我说些什么，但没有。\n她把感情封进了厚厚的冰层，只对外显露她作为女皇的一角…我的答案留在月亮上，她的答案，或许葬在了冰山之下。",
+                "target_en": "Anastasya",
+                "title_en": "Columbina about the Tsaritsa",
+                "content_en": "The first time I sang in the gardens of Zapolyarny Palace, the Tsaritsa happened to pass by. She stood there, silent and motionless, like a statue with no expression carved onto the face. For a moment, I felt as if she wanted to say something to me, but she never did.\nShe seals her emotions beneath thick sheets of ice. The outside world sees but one side of who she is... that of the Tsaritsa. If the answers I sought rest on the moon, perhaps hers lie buried in snow and ice."
+            },
+            {
                 "target_zh": "阿蕾奇诺",
                 "title_zh": "哥伦比娅关于阿蕾奇诺",
                 "content_zh": "壁炉之家孩子们很多，有时会有些吵闹。我听见他们都叫阿蕾奇诺「父亲」，以为这是在壁炉之家时需要遵守的规矩。于是我在阿蕾奇诺经过时，也那样叫了一声。然后我才知道，原来壁炉之家还能那么安静。",
@@ -9877,11 +9997,19 @@
             },
             {
                 "target_zh": "诺艾尔",
-                "title_zh": "法尔伽关于诺艾尔",
+                "title_zh": "法尔伽关于诺艾尔·力量",
                 "content_zh": "那孩子在力量上的天赋连我都很惊讶，听说她现在也在向琴学习单手剑的技巧，不知道等她把双手剑跟单手剑都融会贯通之后，有没有机会继承我的…嗯？你说她上次把单手剑丢上了天花板？好吧…看来还得再给她安排些训练。",
                 "target_en": "Noelle",
-                "title_en": "Varka about Noelle",
+                "title_en": "Varka about Noelle: Strength",
                 "content_en": "Even I was surprised by her innate strength. I heard she's learning the sword from Jean now. After she's mastered both single- and two-handed sword styles, I wonder if she might be able to inherit my... Huh? She chucked her sword straight up into the ceiling last time? Alright then... Guess we need to schedule a few more training sessions for her."
+            },
+            {
+                "target_zh": "诺艾尔",
+                "title_zh": "法尔伽关于诺艾尔·授勋",
+                "content_zh": "关于要给诺艾尔授予什么样的称号，其实我们内部还讨论过许多轮。因为每个被她帮助过的骑士，都想从被帮过的事件中提取一些要素…不过她最后的选择倒是格外坚定，哈哈，大家都会为她高兴的。也多谢你咯，「荣誉骑士前辈」！",
+                "target_en": "Noelle",
+                "title_en": "Varka about Noelle: Knightly Title",
+                "content_en": "We actually held many rounds of discussion about what title we should grant Noelle. It was a real sight to see: Every knight she'd ever helped wanted to incorporate some element of that incident into it somehow... She really put her foot down with the eventual choice, though, hahaha! Either way, we're all happy for her. Thank you for helping to make it happen as well, Honorary Knight!"
             },
             {
                 "target_zh": "洛恩",
@@ -10297,11 +10425,19 @@
             },
             {
                 "target_zh": "诺艾尔",
-                "title_zh": "洛恩关于诺艾尔",
+                "title_zh": "洛恩关于诺艾尔·试炼",
                 "content_zh": "诺艾尔还没有成为正式骑士啊，都过了这么长时间，我还以为她肯定通过骑士试炼了呢…不知道法尔伽在想什么，难道要给诺艾尔准备一个超级大试炼？那她的骑士称号到底要多厉害，才能配得上她的训练时长啊…",
                 "target_en": "Noelle",
-                "title_en": "Lohen about Noelle",
+                "title_en": "Lohen about Noelle: Trials",
                 "content_en": "Noelle's still not officially a knight, huh. How long's it been now? I thought for sure she'd have passed the selection trials... Is Varka holding out for some kind of special trial just for her? Her knightly title's gonna have to be pretty long to match the length of her training..."
+            },
+            {
+                "target_zh": "诺艾尔",
+                "title_zh": "洛恩关于诺艾尔·理由",
+                "content_zh": "反过来想一想…没准诺艾尔现在才成为骑士的理由，其实跟我还有可莉早早进入骑士团是类似的？对某些人来说，骑士之名算是一种好过没有的约束，对另一些人来说，却曾是一种额外的负担。哈，团长们要操的心可真多呀——好在都不算白操心？",
+                "target_en": "Noelle",
+                "title_en": "Lohen about Noelle: Reasons",
+                "content_en": "If you think about it... Maybe the reason Noelle was only made a Knight now is surprisingly similar to the reason why Klee and I were inducted early. For some, a knightly title serves as a needed restraint, but for others, it is a needless burden. Hah. Our Grand Masters must've had so much on their minds — good thing it all worked out in the end, huh?"
             },
             {
                 "target_zh": "优菈",
@@ -10361,6 +10497,14 @@
                 "content_en": "I don't know how she does it! That cat-girl always seems to find the weakest spot in every machine and then... beh, broken. I wish her brother would have a word with her. *sigh* Nevermind... I guess it's a talent, really. Maybe I should have her help me stress test my future creations. If my machines can't survive her curiosity, what chance do they have in battle?"
             },
             {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "桑多涅关于「冰之女皇」",
+                "content_zh": "我尚且会因内心情感的「错谬」感到烦心，但女皇大人…她究竟是如何将「情感」冻结得如此彻底的？",
+                "target_en": "Anastasya",
+                "title_en": "Sandrone about the Tsaritsa",
+                "content_en": "Even I still get bothered by the errors in my heart, but Her Majesty the Tsaritsa... How did she manage to freeze her emotions so completely?"
+            },
+            {
                 "target_zh": "哥伦比娅",
                 "title_zh": "桑多涅关于哥伦比娅·烦人",
                 "content_zh": "哥伦比娅以前就很烦，现在也没好多少。亏我还觉得没她在会清净，谁知道见不到她的时候更烦！真受不了。",
@@ -10401,6 +10545,14 @@
         "img_url": "https://fastcdn.mihoyo.com/content-v2/hk4e/165468/64cc802a006f1989a184ece6001b3809_5857048476168018888.png",
         "ver": "7.0.1",
         "lines": [
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "奥黛塔关于「女皇」陛下",
+                "content_zh": "「女皇」陛下是全至冬的信仰，她事务繁忙，鲜少露面。我能见到她的次数寥寥无几，她十分庄重威严，她的目光不管落在哪里，都像是万年不化的冰雪一般冰冷但坚定。",
+                "target_en": "Anastasya",
+                "title_en": "Odette about the Tsaritsa",
+                "content_en": "Her Majesty the Tsaritsa is Snezhnaya's pillar of faith. Her duties keep her quite occupied, so she rarely makes public appearances. In fact, I've only seen her on a handful of occasions, but she always strikes me as an incredibly regal and solemn figure. No matter where her gaze falls, it is as cold and unwavering as a sheet of ice, one that no amount of time could melt."
+            },
             {
                 "target_zh": "哥伦比娅",
                 "title_zh": "奥黛塔关于「少女」大人",
@@ -10483,6 +10635,14 @@
         "ver": "7.0.1",
         "lines": [
             {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "阿罗夏关于「女皇」陛下",
+                "content_zh": "对于我来说，女皇陛下就像是落在这大地上的雪，她让我们承受彻骨的寒冷，她也帮我们埋葬了恼人的污秽。不知道她哪一天才会垂下怜爱，让我这个雪国之子也有幸能看一眼冰雪融化之后的至冬国。",
+                "target_en": "Anastasya",
+                "title_en": "Alyosha about the Tsaritsa",
+                "content_en": "To me, Her Majesty the Tsaritsa is like the snow that covers this land. She brings a bitter cold we have no choice but to endure, but she also provides a buffer against the darker things in this world. Will any child of this frozen land ever see it thawed...? I do wonder if the Tsaritsa will ever grant that mercy..."
+            },
+            {
                 "target_zh": "奥黛塔",
                 "title_zh": "阿罗夏关于奥黛塔",
                 "content_zh": "最初得知奥黛塔也是呼啸社的成员时，我很惊讶，谁能想到愚人众的成员里也会有人认同呼啸社的理念？不过既然如此，实现那个理想的难度应该没有我想象中的那么大，这个国家的未来仍然值得期待。",
@@ -10523,6 +10683,38 @@
         "img_url": "https://fastcdn.mihoyo.com/content-v2/hk4e/166127/651402e92b7a6ed9b84b4e37551726d2_807052621220072001.png",
         "ver": "7.1.1",
         "lines": [
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "薇斯纳关于「女皇」陛下·忠诚",
+                "content_zh": "我抓过太多自以为是、想要跟陛下唱反调的家伙了。他们嘴里的宏图霸业，全是不堪一击的花拳绣腿。既没有举事的谋略，也没有成事的能力。跟那些所谓的野心家相比…不，我收回这些话。他们不配跟陛下相提并论。\n简而言之，效忠陛下，既是风仙一族的职责，更是我薇斯纳个人的选择哦。",
+                "target_en": "Anastasya",
+                "title_en": "Vesna about the Tsaritsa: Loyalty",
+                "content_en": "I've apprehended far too many self-righteous fools who wish to oppose Her Majesty. Their grand speeches about conquest? All show and no substance. They have neither the strategy to launch a rebellion nor the competence to see it through. Compared to those would-be revolutionaries... No, I take that back. They don't even deserve to be mentioned in the same breath as Her Majesty.\nMy point is, serving the Tsaritsa is not only my duty as a Vila. It's also my personal choice as Vesna."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "薇斯纳关于「女皇」陛下·慈爱",
+                "content_zh": "「慈爱」这个词在陛下口中总是带着冰刺的。她说那是天理强加给神明的诅咒，不是真正的爱。可我偏偏不这么想哦。讨伐魔兽归来，陛下会在手谕末尾添上一句「好好休息」。生之执政的能力被回收后，她也照顾到了我明明藏得很好的失落，把没被回收的部分送回到我这里…\n但这些，以陛下的身份，她本可以不必做的。这么说可能有些僭越，我始终认为，一个神明到底有没有「爱」，应该由子民说了算！所以我说的也算？",
+                "target_en": "Anastasya",
+                "title_en": "Vesna about the Tsaritsa: Compassion",
+                "content_en": "Her Majesty always speaks the word \"compassion\" with an icy sting to it. She says it's a curse imposed upon the gods by the Heavenly Principles, not genuine love. But I very much disagree. Whenever I return from a campaign against monsters, Her Majesty adds \"rest well\" at the end of her personal decree. And after the Ruler of Life's power was reclaimed, she sensed how disappointed I was, despite my efforts to hide it, and sent the unclaimed portion back to me...\nSomeone in her position has no obligation to do any of these things. At the risk of sounding presumptuous, I've always believed that the question of whether a god is truly loving can only be answered by their people. So why shouldn't my verdict count?"
+            },
+            {
+                "target_zh": "达妮卡",
+                "title_zh": "薇斯纳关于达妮卡·小时候",
+                "content_zh": "我们亲爱的达妮卡小姐，别看她现在严肃又深沉，小时候，她可是跟我一起策划过「掀开老师面罩」这种事的捣蛋鬼哦，我们还成功爬到了老师肩膀上呢！虽然最后没得逞，反被罚在冰湖上站了很久军姿…哦不，这点糗事不是重点！重点是，这个鬼点子明明是她先提出来的，要说贪玩，她可一点都不输我。现在倒好，整天对我摆出一副大人看小孩般无语的表情。拜托哦，我才是姐姐。",
+                "target_en": "Danica",
+                "title_en": "Vesna about Danica: Childhood",
+                "content_en": "Oh, dearest Miss Danica... Don't be fooled by her serious and brooding demeanor. We got up to all kinds of mischief together when we were little... Like the time we plotted to steal Teacher's mask right off of his face. We made it all the way up onto his shoulders before getting caught! Sure, we didn't quite pull it off, and yes, we got punished — had to stand at attention on a frozen lake for hours... Ah, but anyway, that's besides the point! She was the one who came up with that crazy idea in the first place! She was every bit the troublemaker I was. And now she gives me that look all the time, like she's the adult and I'm the child. I mean, puh-lease. I'm actually the older one."
+            },
+            {
+                "target_zh": "达妮卡",
+                "title_zh": "薇斯纳关于达妮卡·吵架",
+                "content_zh": "据可靠线报称，有嫌疑人借着举办「吵架大赛」这种莫名其妙的活动为噱头，趁人群起哄之际完成不法交易…我必须管管了。\n所以，我已经替达妮卡报名了，她很擅长「冷面拆台、专戳软肋」，谁能吵得过她呀？一定能帮我拖延很多时间吧。\n加油啊，达妮卡！",
+                "target_en": "Danica",
+                "title_en": "Vesna about Danica: Arguments",
+                "content_en": "We have good intel that certain suspects are using bizarre events like \"Quarreling Contests\" as a front to conduct illegal business transactions, the rowdy crowd serving as a handy distraction... And so, it falls to me to intervene.\nTo that end, I've taken the liberty of signing Danica up. She's a master of deadpan takedowns and hitting people where it hurts. No one can out-quarrel her, so she'll definitely buy me tons of time.\nCounting on you, Danica!"
+            },
             {
                 "target_zh": "桑多涅",
                 "title_zh": "薇斯纳关于「木偶」",
@@ -10603,6 +10795,22 @@
                 "target_en": "Vesna",
                 "title_en": "Vodyanitsa about Vesna",
                 "content_en": "Thanks to Miss Vesna, those theater ticket scalpers know not to push their luck. She said she's planning to invite me to host a small conference on ticket scam prevention soon, and I'm supposed to be singing a song at the end to wrap things up. The thing is, out of all the songs I know, I don't think there's a single one for satirizing scam artists. ...Wait, tactical deception in war should count as a scam, right...? Ummm... maybe I could sing a war epic...?"
+            },
+            {
+                "target_zh": "达妮卡",
+                "title_zh": "沃雅妮莎关于达妮卡",
+                "content_zh": "我和达妮卡小姐虽然不算很熟，但也听说过她的威名。达妮卡小姐过得真辛苦啊，一边要帮女皇陛下分忧，一边还要看住薇斯纳小姐…咳，我什么都没说，没说。",
+                "target_en": "Danica",
+                "title_en": "Vodyanitsa about Danica",
+                "content_en": "I'm not personally very familiar with Miss Danica, though of course, her reputation precedes her. She must have had it tough, answering to the Tsaritsa on one hand while having to deal with Miss Vesna on the other... Ahem, but uh, you didn't hear that. At least, not from me."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "沃雅妮莎关于女皇陛下",
+                "content_zh": "如果女皇陛下来剧院观赏演出。那么我会为她演唱水妖们的「老歌」的。有多老？嗯…虽然还没老到只有女皇陛下听过的地步，但也足够吹起一阵小小的时光遗尘了，希望大家别被这阵扬起的尘沙迷住眼睛而流泪啊。",
+                "target_en": "Anastasya",
+                "title_en": "Vodyanitsa about the Tsaritsa",
+                "content_en": "If Her Majesty the Tsaritsa comes to see a show at the theater, I'll break out the old songs of the Water Imps for her. ...How old? Well... Not so old that only the Tsaritsa has heard them before, but definitely old enough that you can hear the dust coming off when you start singing them. I just hope it doesn't get in people's eyes. Wouldn't want to make everyone cry."
             },
             {
                 "target_zh": "哥伦比娅",
@@ -10692,6 +10900,22 @@
                 "target_en": "Vesna",
                 "title_en": "Mitya about Vesna",
                 "content_en": "Miss Vesna's full of tricks, so she's great fun to play games with. And she's so efficient too! She can finish a whole month's work in the first ten days. Y'know, I'm going to follow her example. Only difference is, I'll leave mine until the last ten days."
+            },
+            {
+                "target_zh": "达妮卡",
+                "title_zh": "米提亚关于达妮卡",
+                "content_zh": "实不相瞒，我曾把达妮卡小姐误认成鲸鱼妖精。类似那种，战斗霜鳍鲸！很帅吧！只可惜完全搞错了，还被她狠狠瞪了下。薇斯纳小姐听了倒是开心得很，差点笑翻到地上。这下好了，女仆长的怒视转移到了她身上。",
+                "target_en": "Danica",
+                "title_en": "Mitya about Danica",
+                "content_en": "Full disclosure: I once mistook Miss Danica for a whale fae. You know, something like a Frostfin Battle Whale! Cool, right? Well, I was completely wrong, and the look she gave me was pretty fierce. Miss Vesna was absolutely thrilled when she heard me say it, though. Almost fell over laughing... which worked out nicely for me, since Danica turned that glare on her instead."
+            },
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "米提亚关于女皇陛下",
+                "content_zh": "你知道能源协会在送我去给愚人众做顾问时是怎么说的吗？「陛下要能源，我们要清净，合在一起怎么不是清净新能源呢？」原来女皇陛下喜欢清净啊，我会注意的。",
+                "target_en": "Anastasya",
+                "title_en": "Mitya about the Tsaritsa",
+                "content_en": "Do you know what the Energy Commission said when they sent me to advise the Fatui? \"Her Majesty needs energy. We need peace and quiet. That makes this a noise-pollution-reducing new energy solution.\" So Her Majesty doesn't want things too noisy, huh? I'll keep that in mind."
             }
         ]
     },
@@ -10702,6 +10926,22 @@
         "img_url": "https://fastcdn.mihoyo.com/content-v2/hk4e/167065/cc404f993d85e2fc83c6e8a581cb04d9_8539687707181816789.png",
         "ver": "7.2.1",
         "lines": [
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "瓦列里关于「女皇」陛下",
+                "content_zh": "作为校官，宏大的战略布局对我太过遥远。不过，我早已从同僚和民众们的交谈中，感受到女皇陛下为至冬的付出。她必定会将至冬引向最理想的未来。因此，我的最高使命，就是让「特殊任务营」始终维持在最佳的战备状态，胜任女皇陛下安排的所有任务。只要女皇陛下一声令下，我会带着全营战士奔赴最为险恶的战场，这将是我们无上的荣光。",
+                "target_en": "Anastasya",
+                "title_en": "Valeriy about the Tsaritsa",
+                "content_en": "As a field officer, I'm far removed from matters of grand strategy. But I've long felt, from what my fellow officers and the people say, how much Her Majesty the Tsaritsa has given for Snezhnaya. She will surely lead this nation to the best possible future. So my foremost duty is to keep the Special Assignments Battalion at peak readiness at all times, prepared for any mission Her Majesty orders. Should she give the word, I'll lead the whole battalion onto the most perilous battlefield there is, and count it our greatest honor."
+            },
+            {
+                "target_zh": "达妮卡",
+                "title_zh": "瓦列里关于达妮卡",
+                "content_zh": "一般情况下，宫廷女仆长达妮卡向普通部队传达指令时，前去接洽的都是上校级别的人物。我本以为达妮卡小姐是个极度严格、慎重的人，或许会仔细验证每个细节。于是，上次合作前，我事先做好了充足的准备，还为行动额外预留了时间。没想到，她处理问题的风格相当利落，最终用时只有预期的两成，还时刻保持着优雅与风度，不愧是女皇陛下的近臣…",
+                "target_en": "Danica",
+                "title_en": "Valeriy about Danica",
+                "content_en": "When the Palace's Head Maid, Danica, relays orders to regular units, it's usually a colonel who meets with her. I'd assumed she would be extremely strict and exacting, the type to verify every last detail. So before our last joint operation, I prepared thoroughly and set aside extra time for it. To my surprise, she handled everything with remarkable efficiency. We finished in a fifth of the time I'd projected, and she maintained her grace and poise throughout. She certainly deserves her place at Her Majesty's side..."
+            },
             {
                 "target_zh": "桑多涅",
                 "title_zh": "瓦列里关于「木偶」",
@@ -10765,6 +11005,208 @@
                 "target_en": "Varka",
                 "title_en": "Valeriy about Varka",
                 "content_en": "While accompanying The Captain, the Special Assignments Battalion once encountered the Knights of Favonius expeditionary force. That day, I watched from a distance as their Grand Master fought. His strength was astonishing, and he wielded his two swords with complete abandon, as if the notion of conserving his strength never even crossed his mind... Or perhaps he's so powerful that he doesn't need to. If only he weren't so fond of hard liquor... my respect for him would easily double."
+            }
+        ]
+    },
+    {
+        "id": 123,
+        "name_zh": "达妮卡",
+        "name_en": "Danica",
+        "img_url": "https://fastcdn.mihoyo.com/content-v2/hk4e/167551/27199bdcb7187b0ca623397ef5542f2a_6882809374571829195.png",
+        "ver": "7.3.1",
+        "lines": [
+            {
+                "target_zh": "安娜丝塔夏",
+                "title_zh": "达妮卡关于「女皇」陛下",
+                "content_zh": "凡人短暂的一生，在陛下不灭的光彩旁，难免显得渺小，如雪夜里一盏明灭不定的残烛。而陛下的眼眸不仅倒映着人类的灯火，也包容着无数妖精生灵，以及至冬每一寸苦寒的大地…在这片广袤又寂寥的冰原上，光与热是那样稀薄，「被看见」本身，就已经是一种爱了。",
+                "target_en": "Anastasya",
+                "title_en": "Danica about the Tsaritsa",
+                "content_en": "Next to Her Majesty's eternal radiance, the fleeting life of a mortal is as insignificant as the flickering, dying light of a candle on a snowy night. Yet one can see the light of every mortal life reflected in Her Majesty's eyes, along with her dedication to the fae and her solemn duty to every inch of this bitterly cold land... Upon this vast and desolate tundra, where light and warmth are so scarce, \"being seen\" is itself a form of love."
+            },
+            {
+                "target_zh": "薇斯纳",
+                "title_zh": "达妮卡关于薇斯纳·客观陈述",
+                "content_zh": "冬契军司令官。实力超群，仪表堂堂，对陛下之忠诚不容置疑。以上，是本人作为宫廷侍从所作之客观陈述，不掺私见。",
+                "target_en": "Vesna",
+                "title_en": "Danica about Vesna: Objective Statement",
+                "content_en": "She is the Commander of the Druzhna. She is dignified in appearance, exceptional in strength, and her loyalty to Her Majesty is unquestionable. I make this statement in my capacity as a court attendant. It is objective and entirely free of personal bias."
+            },
+            {
+                "target_zh": "薇斯纳",
+                "title_zh": "达妮卡关于薇斯纳·个人立场",
+                "content_zh": "众所周知，妖精是长生种，即便过了百岁也仍算年轻。至于薇斯纳，若按人类的年纪折算，心智与行为方式，恐怕都只与孩童相当。童言无忌，本就不必计较。但如果她再趁我坐下时，偷偷将我的头发系在凳腿上，我就把她脑袋后那根钻头剪下来做成金毛掸子…咳，失礼了，以上仅代表个人立场。",
+                "target_en": "Vesna",
+                "title_en": "Danica about Vesna: Personal Stance",
+                "content_en": "As is well-known, fae are a long-lived species. Even at over a hundred years old, they are still considered young. If converted to human years, I would place Vesna's mental faculties and behavior at merely a child's level. Much like a child, her nonsense is harmless and easily ignored most of the time. However, if she secretly ties my hair to the leg of a stool again when I'm sitting down, I'm cutting off her ponytail and turning it into a feather duster... Ahem, excuse me. This is merely a reflection of my personal opinion."
+            },
+            {
+                "target_zh": "桑多涅",
+                "title_zh": "达妮卡关于「木偶」",
+                "content_zh": "显然，我跟法洁欧的话题会更多一些。可惜桑多涅没有给她装载语言模块，因此目前，我们主要通过点头示意和做手势来沟通。",
+                "target_en": "Sandrone",
+                "title_en": "Danica about Marionette",
+                "content_en": "Naturally, I have much more to talk about with Fagio. Unfortunately, Sandrone didn't install a language module for her, so for now, we mainly communicate through nods and gestures."
+            },
+            {
+                "target_zh": "米提亚",
+                "title_zh": "达妮卡关于米提亚",
+                "content_zh": "即便是在须弥，像这般杰出优秀的科研学者，也是很难找到的。",
+                "target_en": "Mitya",
+                "title_en": "Danica about Mitya",
+                "content_en": "Even in Sumeru, researchers of his caliber are hard to find."
+            },
+            {
+                "target_zh": "瓦列里",
+                "title_zh": "达妮卡关于瓦列里",
+                "content_zh": "因此瓦列里少校也经常很难找到他。噗…",
+                "target_en": "Valeriy",
+                "title_en": "Danica about Valeriy",
+                "content_en": "That must be why Major Valeriy has such a hard time tracking him down. Pfft..."
+            },
+            {
+                "target_zh": "沃雅妮莎",
+                "title_zh": "达妮卡关于沃雅妮莎",
+                "content_zh": "沃雅妮莎小姐的性子，想必会和薇斯纳很合得来。因此，我衷心希望她们别凑在一块儿胡闹。至少别在至冬宫内，别在陛下眼前。否则，不难想象将会有多少难以收场的乱局。",
+                "target_en": "Vodyanitsa",
+                "title_en": "Danica about Vodyanitsa",
+                "content_en": "Given Miss Vodyanitsa's temperament, I imagine she and Vesna would get along very well. I can only hope the two never join forces to cause mischief. At least not inside the palace or in front of Her Majesty. There are some messes I'd rather not have to clean up."
+            },
+            {
+                "target_zh": "迪希雅",
+                "title_zh": "达妮卡关于迪希雅",
+                "content_zh": "沙漠里无人不识「炽鬃之狮」的名号，我和她算不打不相识。她为人豪爽，我们至今仍有书信往来。信中尽可省去客套敬语，也不必斟酌措辞，互称「哥们姐们」，是佣兵间的最高信任。",
+                "target_en": "Dehya",
+                "title_en": "Danica about Dehya",
+                "content_en": "In the desert, everyone knows of the \"Flame-Mane.\" Like most mercenaries, our friendship started with the cross of our blades. She's a straightforward person, and we still exchange letters to this day. There are no formalities or careful wording between us. Calling each other \"bro\" or \"sis\" is the highest mark of trust among mercs."
+            },
+            {
+                "target_zh": "艾梅莉埃",
+                "title_zh": "达妮卡关于艾梅莉埃",
+                "content_zh": "我曾卷入枫丹灰河的一起案件，当时的现场证据对我很不利。作为那起事件的「现场清理人」，艾梅莉埃小姐不眠不休地工作，最终用她找出的新证据帮我洗脱了嫌疑。事后我想备礼致谢，她却婉言这只是本职工作，若非要谢，一枝花便好。于是，我们的相识，就始于一朵湖光铃兰。",
+                "target_en": "Emilie",
+                "title_en": "Danica about Emilie",
+                "content_en": "I was once involved in a case in Fontaine's Fleuve Cendre where the evidence at the scene was heavily stacked against me. As the Forensic Cleaner in charge, Miss Emilie worked tirelessly. She uncovered new evidence, and ultimately, cleared my name. After that incident, I wanted to give her a gift to thank her, but she politely declined. She said she was just doing her job, and that if I insisted on thanking her, a simple flower would suffice. So that's how our friendship began, with a single Lakelight Lily."
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "name_zh": "安娜丝塔夏",
+        "name_en": "Anastasya",
+        "img_url": "https://fastcdn.mihoyo.com/content-v2/hk4e/167556/527db5e2a2a3808373ea71034f54a942_9215258931045006198.png",
+        "ver": "7.3.1",
+        "lines": [
+            {
+                "target_zh": "哥伦比娅",
+                "title_zh": "安娜丝塔夏关于「少女」",
+                "content_zh": "那只小鸽子飞进我宫廷时，我本想将她与她的月光一同留驻在冬宫。但她的歌太明亮、太遥远，就像是晴朗无风的夜晚，洒落在白桦树下的月亮。\n让她无忧无虑地飞吧。爱属于所有人，歌声与月光也是这样。",
+                "target_en": "Columbina",
+                "title_en": "Anastasya about Damselette",
+                "content_en": "When that little dove flew into my court, I initially wished to keep her and her moonlight in Zapolyarny Palace. But her song was too bright, too distant, like the moon spilling beneath the white birch trees on a clear, windless night.\nFly free, Golubushka. Love belongs to everyone, and so do songs and moonlight."
+            },
+            {
+                "target_zh": "阿蕾奇诺",
+                "title_zh": "安娜丝塔夏关于「仆人」",
+                "content_zh": "我并不在意执行官们追求自身的理想，况且「壁炉之家」设立的本意，就是给那些流离失所、失去至亲的孩子留一处容身之所。但无垠的爱终是不切实际的，爱的背后必然伴随着牺牲，其代价唯有付出之人知晓…既然她愿以自己的牺牲换取「壁炉之家」的独立，我会允许。",
+                "target_en": "Arlecchino",
+                "title_en": "Anastasya about The Knave",
+                "content_en": "I do not mind the Harbingers pursuing their own goals. Besides, the original purpose of the House of the Hearth was to provide sanctuary for displaced children who had lost their loved ones. But unconditional love is ultimately an unrealistic ideal. Love inevitably comes with sacrifice, the price of which is known only to the one who pays it... Since she is willing to sacrifice herself in exchange for the House's independence, I shall allow it."
+            },
+            {
+                "target_zh": "桑多涅",
+                "title_zh": "安娜丝塔夏关于「木偶」",
+                "content_zh": "玛丽诺奇卡…小玛丽安·吉约丹。刚到至冬的时候，那姑娘远比现在孤僻得多，整天把自己锁在军械宫里做研究，唯独被同僚惹恼时，才会怀着满腹怒意跑来向我投诉。最近她那种心口不一的模样少了许多，虽不清楚缘由，但总归是件好事。\n顺带一提，她烘焙点心的手艺相当不错。在这方面，你永远可以信任枫丹人。",
+                "target_en": "Sandrone",
+                "title_en": "Anastasya about Marionette",
+                "content_en": "Marinochka... Mary-Ann Guillotin the younger. She was far more withdrawn than now when she first arrived. She would lock herself up in the Armory Palace all day to do her research. I would only see her when her colleagues provoked her ire and she would come running to me to complain. Recently, her tendency to say one thing while meaning another has lessened significantly. I do not know the reason, but the change becomes her.\nAh, yes — she is also quite good at baking pastries. You can always trust a Fontainian in such things."
+            },
+            {
+                "target_zh": "达达利亚",
+                "title_zh": "安娜丝塔夏关于「公子」",
+                "content_zh": "争强斗勇之所以有害，是因为人在渴望取胜的时候，总是会迫不及待地使出真本领。这样一来，别人就会知道，他的真本领不过如此。好战与善战从来都不是一回事。阿贾克斯还是太年轻了，但至少他学得很快。",
+                "target_en": "Tartaglia",
+                "title_en": "Anastasya about Childe",
+                "content_en": "Being overly competitive can be harmful. When one is eager to win, they are all too eager to reveal their true skills, which only serves to quickly inform the opponent of one's limits. Being fond of battle and being skilled in battle are not the same thing. Ajax is still too young, but at least he learns quickly."
+            },
+            {
+                "target_zh": "温迪",
+                "title_zh": "安娜丝塔夏关于巴巴托斯",
+                "content_zh": "少喝点吧。",
+                "target_en": "Venti",
+                "title_en": "Anastasya about Barbatos",
+                "content_en": "He drinks too much."
+            },
+            {
+                "target_zh": "钟离",
+                "title_zh": "安娜丝塔夏关于摩拉克斯",
+                "content_zh": "抱歉。如果你想打听摩拉克斯的过去，我无法回答你。这是我和他契约的一部分，况且我也从未亲历过那些远在我出生前的历史。\n你要是想知道我对他的看法，那我的回答也很简单——你可以毫无保留地相信他想要守护璃月的意志和实力。",
+                "target_en": "Zhongli",
+                "title_en": "Anastasya about Morax",
+                "content_en": "My apologies. I cannot answer any questions you may have about Morax's past. This is part of the contract that I and he have struck, and besides, it concerns historical events that I cannot personally attest to since they occurred long before I was born.\nIf you wish to know my opinion of him, my answer is quite simple — you can have absolute trust in his will and strength to protect Liyue."
+            },
+            {
+                "target_zh": "雷电将军",
+                "title_zh": "安娜丝塔夏关于巴尔泽布",
+                "content_zh": "神也好、人也罢，大抵都是怀抱过无可挽回的创痛，才会渴望追求所谓幸福的永恒。\n可什么是永恒呢？如果代价是要舍弃爱、舍弃凡世的幸福，甚至剥离属于人的那颗心…这样的永恒，与为他们带来苦难的命运，又有多大的区别呢？\n所幸，我友人的妹妹被你们唤醒了。只是这世界的创造者，还沉睡在它那可悲的旧梦中。",
+                "target_en": "Raiden Shogun",
+                "title_en": "Anastasya about Beelzebul",
+                "content_en": "Whether they be gods or humans, all who desire an eternity of happiness have had to bear irrevocable pain and suffering.\nBut what is eternity? If the price to pay is to forsake love, to forsake the mortal world's happiness, to become separated from one's own heart... How different would this eternity be from the fate that brought them suffering in the first place?\nIt is fortunate that you woke my friend's sister... and a shame that the creator of this world yet sleeps in its tragic, ancient dream."
+            },
+            {
+                "target_zh": "纳西妲",
+                "title_zh": "安娜丝塔夏关于布耶尔",
+                "content_zh": "摩诃善法大吉祥智慧主…？咦，好像有些不对，我记忆中的布耶尔，原本应该是…",
+                "target_en": "Nahida",
+                "title_en": "Anastasya about Buer",
+                "content_en": "The Blessed One of Wisdom, Mahakusaladhamma...? Wait, something seems off. The Buer I remember was... hmm..."
+            },
+            {
+                "target_zh": "玛薇卡",
+                "title_zh": "安娜丝塔夏关于赫布里穆",
+                "content_zh": "我知晓的这个名字，从来都属于那些敢于以凡人之躯点燃太阳的勇士。玛薇卡也不例外。",
+                "target_en": "Mavuika",
+                "title_en": "Anastasya about Haborym",
+                "content_en": "All who have claimed this name have been warriors who dared to ignite the sun with their mortal forms. Mavuika is no exception."
+            },
+            {
+                "target_zh": "达妮卡",
+                "title_zh": "安娜丝塔夏关于达妮卡",
+                "content_zh": "她游历过诸国，最终仍将生命交托给我。那么我自会以等重的信任，将内务交付于她。\n只是…达涅琪卡在我面前实在是太拘谨了，礼数严苛得甚至胜过她外祖母。我和她说，不必时刻绷得那么紧，结果她立刻躬身请罪，说会拼尽全力改正，随后…绷得更紧了。",
+                "target_en": "Danica",
+                "title_en": "Anastasya about Danica",
+                "content_en": "After traveling across the many nations, she still chose to dedicate her life to me. Therefore, I shall entrust my private affairs to her with an equal measure of trust.\nIf there was one thing I might find fault with Danechka for... It is that she is too reserved in my presence. Her strictness in etiquette surpasses even her grandmother's. I once told her not to be so stiff around me, upon which she bowed immediately and apologized, saying that she would do her utmost to correct this... before behaving more stiffly than ever before."
+            },
+            {
+                "target_zh": "薇斯纳",
+                "title_zh": "安娜丝塔夏关于薇斯纳",
+                "content_zh": "人们常说，戴着干净的丝绒手套没法享用油腻的炖肉。但要我说，这无非是教养与技艺的问题。薇秋什卡在这方面就做得很好，从不会让那些飞溅的污渍弄脏她的手指，而且胃口向来不错。\n当然，我不只是在称赞她的餐桌礼仪。",
+                "target_en": "Vesna",
+                "title_en": "Anastasya about Vesna",
+                "content_en": "People often say that you cannot enjoy greasy goulash with velvet gloves. But this most certainly comes down to upbringing and technique. In that regard, Vesyushka is most adept. No filth splashes on her fingers despite her ever-healthy appetite...\nOf course, I am not speaking merely of her table manners."
+            },
+            {
+                "target_zh": "米提亚",
+                "title_zh": "安娜丝塔夏关于米提亚",
+                "content_zh": "安静、严谨、勤恳的学者。他每次向我述职时，言行举止都规矩得挑不出半点差错。\n…嗯？我的评价有什么疏漏吗？",
+                "target_en": "Mitya",
+                "title_en": "Anastasya about Mitya",
+                "content_en": "A quiet, meticulous, and diligent researcher. Every time he reports to me, his conduct is so proper that I cannot find fault with him in the least.\n...Hmm? Is there something missing from my evaluation?"
+            },
+            {
+                "target_zh": "沃雅妮莎",
+                "title_zh": "安娜丝塔夏关于沃雅妮莎",
+                "content_zh": "她的歌是哀伤的，却也是明亮的，就像冬天静静流淌的溪水。无论水妖一族如何看待我，至少，这个小姑娘的歌声是值得被爱的。",
+                "target_en": "Vodyanitsa",
+                "title_en": "Anastasya about Vodyanitsa",
+                "content_en": "Her voice is sorrowful yet bright, like the quiet flow of a winter stream. No matter how the Water Imps view me, at the very least, this young girl's song deserves my love."
+            },
+            {
+                "target_zh": "奥黛塔",
+                "title_zh": "安娜丝塔夏关于奥黛塔",
+                "content_zh": "我看过她母亲的舞。从容、轻盈、优雅，像雪落在水面上。但她的舞步与那不同。决绝、炽烈，像是要把全部的生命倾注在舞台上。分明是在回旋，却不给爱与恨留下回旋的空间。\n所以，我不打算让她继承任何人的名衔。至少现在没有这样的打算。",
+                "target_en": "Odette",
+                "title_en": "Anastasya about Odette",
+                "content_en": "I have seen her mother dance. Poised, light, elegant, like snow falling upon water. She dances differently. Resolute, passionate, devoting her all, even her life, to the stage. She pirouettes, yet leaves neither love nor hatred any leeway.\nTherefore, I do not intend to let her inherit anyone's title. Not for now, at least."
             }
         ]
     }

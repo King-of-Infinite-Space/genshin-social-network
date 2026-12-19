@@ -1,4 +1,9 @@
 {
+    "安娜丝塔夏": {
+        "alias_zh": ["女皇", "瓦沙嘉"],
+        "alias_en": ["the Tsaritsa", "Vassaga"],
+        "_comment": ["达达利亚/流浪者/阿蕾奇诺/菲林斯/哥伦比娅/桑多涅/奥黛塔/阿罗夏/薇斯纳/沃雅妮莎/米提亚/瓦列里/达妮卡", "温迪/钟离/雷电将军/纳西妲/芙宁娜/玛薇卡"]
+    },
     "桑多涅": {
         "alias_zh": ["「木偶」"],
         "alias_en": ["Marionette"]
@@ -52,8 +57,8 @@
         "_comment": ["温迪/甘雨/雷电将军","多莉", "那维莱特"]
     },
     "温迪": {
-        "alias_zh": ["风之神"],
-        "alias_en": ["the Anemo Archon"],
-        "_comment": ["刻晴/那维莱特"]
+        "alias_zh": ["风之神", "巴巴托斯"],
+        "alias_en": ["the Anemo Archon", "Barbatos"],
+        "_comment": ["刻晴/那维莱特", "安娜丝塔夏"]
     }
 }
